@@ -123,7 +123,7 @@ Ubah PORT di .env jika 5001 sudah digunakan
 
 ## 📝 License
 
-ISC
+MIT
 
 ## 👨‍💻 Author
 
